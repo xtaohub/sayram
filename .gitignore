@@ -1,0 +1,16 @@
+# build and run artifacts
+build/
+output/
+
+# local editor/OS files
+.DS_Store
+
+# reference paper (not part of the source tree)
+docs/*.pdf
+/examples/basic3d
+/examples/storm2013_app
+examples/data/
+examples/build/
+/REORGANIZATION_HANDOFF.md
+/tmp-docs/
+local/
